@@ -59,20 +59,6 @@ The bootcamp introduces comprehensive and advanced concepts in Artificial Intell
 - Model Training, Optimization & Evaluation
 - Cloud Services for AI & MLOps
 
-## Repository Structure
-
-The repository is organized by week, with each folder containing that week's notes, labs, and assignments:
-
-```
-Tuwaiq-Academy-Building-and-Developing-AI-Models-Bootcamp/
-├── Week-01/
-├── Week-02/
-├── ...
-├── Week-12/
-├── Projects/
-└── README.md
-```
-
 ## Projects
 
 | # | Project | Description | Link |
