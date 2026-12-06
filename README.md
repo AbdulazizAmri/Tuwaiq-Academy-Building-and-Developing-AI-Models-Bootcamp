@@ -8,6 +8,10 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0A66C2?style=for-the-badge)
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-6A1B9A?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-00897B?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-C62828?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-283593?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-EF6C00?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-2EA44F?style=for-the-badge)
 
 </div>
