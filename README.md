@@ -18,7 +18,7 @@
 
 This repository documents my journey through the **Building and Developing AI Models Bootcamp** at [Tuwaiq Academy](https://tuwaiq.edu.sa). It contains my exercises, assignments, labs, and projects completed throughout the program.
 
-The bootcamp introduces comprehensive and advanced concepts in Artificial Intelligence, with a strong foundation in **Machine Learning** and **Deep Learning** using **Python**. It focuses on using data effectively to train, improve, and evaluate models, with hands-on applications in fields such as **Computer Vision** and **Natural Language Processing (NLP)**.
+The bootcamp introduces comprehensive and advanced concepts in Artificial Intelligence, with a strong foundation in **Machine Learning** and **Deep Learning** using **Python**. It focuses on using data effectively to train, improve, and evaluate models, with hands-on applications in **Natural Language Processing (NLP)**, **Computer Vision**, **Large Language Models (LLMs)**, and **Retrieval-Augmented Generation (RAG)**.
 
 ## Bootcamp Details
 
@@ -46,8 +46,10 @@ The bootcamp introduces comprehensive and advanced concepts in Artificial Intell
 - Data Collection, Analysis & Preprocessing
 - Machine Learning
 - Deep Learning
-- Computer Vision
 - Natural Language Processing (NLP)
+- Computer Vision
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
 - Model Training, Optimization & Evaluation
 - Cloud Services for AI & MLOps
 
