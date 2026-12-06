@@ -31,6 +31,7 @@ The bootcamp introduces comprehensive and advanced concepts in Artificial Intell
 | **Provider** | Tuwaiq Academy |
 | **Program** | Building and Developing AI Models Bootcamp |
 | **Instructor** | Maha Altalk |
+| **Teaching Assistant** | Ibrahem Altowalah |
 | **Duration** | 12 weeks |
 | **Dates** | November 8, 2026 – January 28, 2027 |
 | **Location** | Riyadh — Tuwaiq Academy Headquarters |
@@ -102,4 +103,4 @@ Tuwaiq-Academy-Building-and-Developing-AI-Models-Bootcamp/
 
 ## Acknowledgments
 
-Special thanks to **Tuwaiq Academy** and the bootcamp instructor, **Maha Altalk**, for her guidance and support throughout this program.
+Special thanks to **Tuwaiq Academy** and the bootcamp instructor, **Maha Altalk**, and teaching assistant, **Ibrahem Altowalah**, for their guidance and support throughout this program.
